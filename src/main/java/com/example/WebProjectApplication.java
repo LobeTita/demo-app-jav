@@ -22,7 +22,7 @@ public class WebProjectApplication {
 
                 "<body style='font-family:Arial; text-align:center; background:linear-gradient(to right, #e3f2fd, #ffffff);'>" +
 
-                "    <h1 style='color:#0d47a1;'>🚀 CloudFolks HUB</h1>" +
+                "    <h1 style='color:#0d47a1;'>🚀 Lobe Logistic Ltd</h1>" +
                 "    <h2 style='color:#1976d2;'>Quest 3 Demo Application</h2>" +
                 "    <p style='font-size:18px;'>AWS CI/CD Pipeline Demonstration</p>" +
 
